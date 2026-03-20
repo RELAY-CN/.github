@@ -19,7 +19,7 @@ Mail: dr@der.kim
 |--------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------|
 | **RustedWarfare**  | **RELAY-CN Service Web**                | Front-end management interface for the Rusted Warfare series                                      |
 | **RustedWarfare**  | **RELAY-CN Service API**                | Back-end API for the Rusted Warfare series                                                        |
-| **RustedWarfare**  | **IronCore** (New RW-HPS)               | Public game server for Rusted Warfare                                                              |
+| **RustedWarfare**  | **IronCore** (New RW-HPS)               | Public game server for Rusted Warfare (代码出售中)                                                              |
 | **RustedWarfare**  | **FakePlayer**                          | Create fake players in the room                                                                  |
 | **Networking**     | **LANX**                                | Virtual LAN based on KCP+TAP+P2P/RELAY for Windows                                                 |
 
