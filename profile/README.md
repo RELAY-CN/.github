@@ -41,6 +41,6 @@ The use of this license is mandatory for all projects of the team, whether decla
 [LICENSE.md](https://github.com/RELAY-CN/.github/blob/main/LICENSE.md)
 
 ---
-深入玩家 走入玩家 服务玩家
+深入玩家 走入玩家 服务玩家  
 ~~开源不会有前途的 :)~~  
 ~~为什么不借助AI的力量呢 欢迎加入我们来使用无限的 OPENAI 先进模型 与 Fable 5~~  
