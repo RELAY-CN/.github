@@ -19,8 +19,7 @@ Mail: dr@der.kim
 |--------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------|
 | **RustedWarfare**  | **RELAY-CN Service Web**                | Front-end management interface for the Rusted Warfare series                                      |
 | **RustedWarfare**  | **RELAY-CN Service API**                | Back-end API for the Rusted Warfare series                                                        |
-| **RustedWarfare**  | **IronCore** (New RW-HPS)               | Public game server for Rusted Warfare (代码出售中)                                                              |
-| **RustedWarfare**  | **FakePlayer**                          | Create fake players in the room                                                                  |
+| **RustedWarfare**  | **IronCore** (New RW-HPS)               | Public game server for Rusted Warfare                                                             |
 
 > If you see the name, but can not find, then the project is internal private non-open source project  
 > Some small items, or items we deem inappropriate, will not be written to this table.  
@@ -42,6 +41,6 @@ The use of this license is mandatory for all projects of the team, whether decla
 [LICENSE.md](https://github.com/RELAY-CN/.github/blob/main/LICENSE.md)
 
 ---
-Sakura~  
-~~Also the cutest~~  
-~~开源不会有前途的 :)~~
+深入玩家 走入玩家 服务玩家
+~~开源不会有前途的 :)~~  
+~~为什么不借助AI的力量呢 欢迎加入我们来使用无限的 OPENAI 先进模型 与 Fable 5~~  
