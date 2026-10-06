@@ -37,7 +37,7 @@ Mail: dr@der.kim
 ![C](https://img.shields.io/badge/C-00599c?logo=c&logoColor=white&style=for-the-badge)
 
 ### LICENSE
-The use of this license is mandatory for all projects of the team, whether declared or not :
+Unless a project explicitly declares the use of another license, this license applies by default to all projects of the team :
 [LICENSE.md](https://github.com/RELAY-CN/.github/blob/main/LICENSE.md)
 
 ---
