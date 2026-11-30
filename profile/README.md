@@ -10,6 +10,7 @@ Welcome to RELAY-CN Group — a privately owned team dedicated to delivering fas
 # Contact Us (Person in charge)
 Github: [Dr](https://github.com/deng-rui)    
 Mail: dr@der.kim  
+Tencent Group : 574579249  
 
 # Other
 [QuickLinkX](https://github.com/QuickLinkX)'s upstream team
