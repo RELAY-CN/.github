@@ -43,5 +43,9 @@ Unless a project explicitly declares the use of another license, this license ap
 
 ---
 深入玩家 走入玩家 服务玩家  
-~~开源不会有前途的 :)~~  
-~~为什么不借助AI的力量呢 欢迎加入我们来使用无限的 OPENAI 先进模型 与 Fable 5~~  
+为什么不借助AI的力量呢 欢迎加入我们:  
+项目使用 模型:
++ GPT-6.2/6-Astra Max
++ GPT-6.2-Sol Max
++ Claude Opus 5.5 High
++ Fable 5.2 Max
