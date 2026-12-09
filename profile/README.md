@@ -41,6 +41,10 @@ Tencent Group : 574579249
 Unless a project explicitly declares the use of another license, this license applies by default to all projects of the team :
 [LICENSE.md](https://github.com/RELAY-CN/.github/blob/main/LICENSE.md)
 
+#### With thanks
+NVIDIA Jensen Huang’s small head  
+@EmphasizeIX ’s a chick  
+
 --- 
 为什么不借助AI的力量呢?  
 感谢 NVIDIA Jensen Huang, 为本团队的杠杆提供了不可或缺的助力, 使团队拥有极大的资金.  
