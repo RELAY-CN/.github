@@ -41,9 +41,9 @@ Tencent Group : 574579249
 Unless a project explicitly declares the use of another license, this license applies by default to all projects of the team :
 [LICENSE.md](https://github.com/RELAY-CN/.github/blob/main/LICENSE.md)
 
----
-深入玩家 走入玩家 服务玩家  
-为什么不借助AI的力量呢 欢迎加入我们:  
+--- 
+为什么不借助AI的力量呢?  
+感谢 NVIDIA Jensen Huang, 为本团队的杠杆提供了不可或缺的助力, 使团队拥有极大的资金.  
 项目使用 模型:
 + GPT-6.2/6-Astra Max
 + GPT-6.2-Sol Max
