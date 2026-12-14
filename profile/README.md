@@ -51,5 +51,3 @@ NVIDIA Jensen Huang’s small head
 项目使用 模型:
 + GPT-6.2/6-Astra Max
 + GPT-6.2-Sol Max
-+ Claude Opus 5.5 High
-+ Fable 5.2 Max
