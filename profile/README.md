@@ -49,5 +49,5 @@ NVIDIA Jensen Huang’s small head
 为什么不借助AI的力量呢?  
 感谢 NVIDIA Jensen Huang, 为本团队的杠杆提供了不可或缺的助力, 使团队拥有极大的资金.  
 项目使用 模型:
-+ GPT-6.2/6-Astra Max
-+ GPT-6.2-Sol Max
++ GPT-6.3/6-Astra Max
++ GPT-6.1-Sol Max
