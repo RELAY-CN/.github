@@ -1,53 +1,61 @@
-# RELAY-CN
-Welcome to RELAY-CN Group — a privately owned team dedicated to delivering fast, reliable, and seamless connectivity for gamers, empowering an unparalleled gaming experience.
+<h1 align="center">
+  <img src="../docs/images/relay-cn.svg" width="56" height="56" alt="RELAY-CN 标志"><br>
+  RELAY-CN
+</h1>
 
-+ We are committed to exploring and applying cutting-edge technologies, driving the practical implementation of innovations and unlocking new possibilities.
-+ Our team actively pioneers the use of new programming languages and algorithms, continuously refining our technical architecture and service efficiency to ensure ongoing optimization for every player.
-+ We focus on building a robust gaming ecosystem and contributing momentum for its sustainable growth. In addition, we engage in the development of underlying infrastructure, offering critical support for diverse services and elevating the ecosystem to new heights.
+<p align="center">
+  <strong>简体中文</strong> · <a href="README.en.md">English</a>
+</p>
 
-**Please honor the developers, without the hard work of others, there would be no convenience**  
+RELAY-CN 成立于 2021 年，是专注于《铁锈战争》（Rusted Warfare）联机服务与软件研发的技术团队。
 
-# Contact Us (Person in charge)
-Github: [Dr](https://github.com/deng-rui)    
-Mail: dr@der.kim  
-Tencent Group : 574579249  
+团队运营 RELAY 中继节点和游戏服务器，维护公共房间列表与社区地图库，并为服务器管理员、地图作者和客户端开发者提供配套工具。
 
-# Other
-[QuickLinkX](https://github.com/QuickLinkX)'s upstream team
+[官方网站](https://www.rw.der.kim/) · [服务控制台](https://dash.rw.der.kim/) · [联机接入文档](https://www.yuque.com/derdct/relay-cn/join) · [地图库](https://maps.rw.nebulapause.com/) · [在线地图编辑器](https://relay-cn.github.io/TMX-Web-Edit/)
 
-# Project
-|     **Category**   | **Project Name**                        | **Description**                                                                                  |
-|--------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------|
-| **RustedWarfare**  | **RELAY-CN Service Web**                | Front-end management interface for the Rusted Warfare series                                      |
-| **RustedWarfare**  | **RELAY-CN Service API**                | Back-end API for the Rusted Warfare series                                                        |
-| **RustedWarfare**  | **IronCore** (New RW-HPS)               | Public game server for Rusted Warfare                                                             |
+## 代表项目
 
-> If you see the name, but can not find, then the project is internal private non-open source project  
-> Some small items, or items we deem inappropriate, will not be written to this table.  
+| 项目 | 功能与应用 |
+| --- | --- |
+| [IronCore](https://github.com/RELAY-CN/IronCore) | 《铁锈战争》服务端，支持自动开局、排位赛和 RELAY 中继，提供 Java 与原生版本。 |
+| [BetterGameList](https://github.com/RELAY-CN/BetterGameList) | 识别并过滤公共房间列表中的广告，兼容原版游戏的房间列表接口。 |
+| [TMX Web Edit](https://github.com/RELAY-CN/TMX-Web-Edit) | 网页版地图编辑器，支持地形绘制、单位放置和任务触发器配置，可导出游戏直接读取的 TMX 地图。 |
+| [Rusted Warfare · libGDX](https://github.com/RELAY-CN/RustedWarfare-For-libGDX) | 桌面与 Android 客户端移植项目。两个平台共用原版 1.15 的游戏逻辑和地图，分别适配鼠标与触控操作。 |
 
-### Languages
-![Java](https://img.shields.io/badge/Java-ffb600?logo=java&logoColor=white&style=for-the-badge)
-![Kotlin](https://img.shields.io/badge/Kotlin-7f52ff?logo=kotlin&logoColor=white&style=for-the-badge)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=for-the-badge)  
+<details>
+<summary>客户端运行画面 · Linux 与 Android</summary>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?logo=javascript&logoColor=black&style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+<p align="center">
+  <img src="../docs/images/libgdx-bridges-over-lava.webp" width="52%" alt="Linux 客户端在 Bridges Over Lava 地图上的对局，右侧为建造菜单">
+  <img src="../docs/images/android-interlocked.png" width="43%" alt="Android 模拟器中 Interlocked 地图上的对局，右上角为小地图">
+  <br>
+  <em>左图为 Linux 桌面端，右图为 Android 模拟器。</em>
+</p>
 
-![C#](https://img.shields.io/badge/C%23-68217a?logo=c-sharp&logoColor=white&style=for-the-badge)
-![PHP](https://img.shields.io/badge/PHP-777bb4?logo=php&logoColor=white&style=for-the-badge)
-![C](https://img.shields.io/badge/C-00599c?logo=c&logoColor=white&style=for-the-badge)
+</details>
 
-### LICENSE
-Unless a project explicitly declares the use of another license, this license applies by default to all projects of the team :
-[LICENSE.md](https://github.com/RELAY-CN/.github/blob/main/LICENSE.md)
+## 研发方向与技术栈
 
-#### With thanks
-NVIDIA Jensen Huang’s small head  
-@EmphasizeIX ’s a chick  
+| 研发方向 | 主要语言与技术 |
+| --- | --- |
+| [服务器调度](https://github.com/RELAY-CN/DockerManager) · [节点管理](https://github.com/RELAY-CN/DockerManager-Agent) | Go、Docker |
+| [定时任务](https://github.com/RELAY-CN/TimeTaskQuartz) | Kotlin、Quartz |
+| [门户网站](https://github.com/RELAY-CN/RELAY-CN-Main-Web) · [地图编辑](https://github.com/RELAY-CN/TMX-Web-Edit) | JavaScript、TypeScript、Vue 3、Canvas |
+| [客户端框架](https://github.com/RELAY-CN/RustedWarfare-Framework-Api) · [界面渲染](https://github.com/RELAY-CN/RustedWarfare-For-libGDX/tree/main/RmlUi) | Kotlin、C++17、libGDX、RmlUi、JNI |
+| [字节码映射](https://github.com/RELAY-CN/Devil) · [字节码转换](https://github.com/RELAY-CN/ASM-Framework) | Kotlin、Java、ASM |
+| [游戏数值模拟](https://github.com/RELAY-CN/RustedWarfare-Base-Engine) | C17 数值内核，提供 Rust、Java 和 Python 调用示例 |
+| [游戏智能体](https://github.com/RELAY-CN/RustedWarfare-For-AI-Agent) · [战斗策略研究](https://github.com/RELAY-CN/RustedWarfare-AI-Combat-Model) | Python、NumPy、MCP |
 
---- 
-为什么不借助AI的力量呢?  
-感谢 NVIDIA Jensen Huang, 为本团队的杠杆提供了不可或缺的助力, 使团队拥有极大的资金.  
-项目使用 模型:
-+ GPT-6.3/6-Astra Max
-+ GPT-6.1-Sol Max
+[全部公开仓库](https://github.com/orgs/RELAY-CN/repositories?type=public)
+
+## 联系与合作
+
+- **项目合作** · 团队负责人 [Dr](https://github.com/deng-rui) · [dr@der.kim](mailto:dr@der.kim)
+- **社区交流** · QQ 群 574579249
+- **技术反馈** · 各项目仓库的 Issues 页面
+
+RELAY-CN 是 [QuickLinkX](https://github.com/QuickLinkX) 的上游技术团队。
+
+---
+
+各项目的使用与分发条款以相应仓库的许可证为准。未另行声明的项目适用 [RELAY-CN 团队许可证](../LICENSE.md)。
